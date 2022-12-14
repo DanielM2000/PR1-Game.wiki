@@ -1,4 +1,4 @@
-**Game Requriements**
+**Game Requirements**
 
 Daniel McCullough
 
