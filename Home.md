@@ -17,7 +17,9 @@ Platformer game
 6.
 
 **Proposed Development**
+
 Programming Language: C+
+
 Game Engine: Unity
 
 
