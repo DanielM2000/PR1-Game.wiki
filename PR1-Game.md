@@ -6,7 +6,7 @@ Louie Woodford
 
 **Description**
 
-Platformer game. The player a wide range of platforming tools like double jumping, wall jumping and dashing to overcome obstacle based platformer challenges that incentivises skilled play and speed running. The player can win the game by reaching the end checkpoint of the level, they can also lose if they get hit three times by traps.  
+In this game the player a wide range of platforming tools like double jumping, wall jumping and dashing to overcome obstacle based platformer challenges that incentivises skilled play and speed running. The player can win the game by reaching the end checkpoint of the level, they can also lose if they get hit three times by traps.  
 
 **User Requirements**
 1. The user can move left, right and jump up.
