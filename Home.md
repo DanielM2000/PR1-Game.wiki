@@ -6,6 +6,8 @@ Louie Woodford
 
 **Description**
 
+Platformer game
+
 **User Requirements**
 1. The user can move left, right and jump up.
 2. There are many items the player can pick up
