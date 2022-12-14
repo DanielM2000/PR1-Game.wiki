@@ -1,5 +1,7 @@
-`````**Game requirements**`````
+**Game Requriements**
+
 Daniel McCullough
+
 Louie Woodford
 
 **Description**
