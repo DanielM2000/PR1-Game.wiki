@@ -22,7 +22,7 @@ The longevity and depth of the gameplay comes from the games score multiplier an
 
 **Proposed Development**
 
-Programming Language: C+
+Programming Language: C#
 
 Game Engine: Unity
 
